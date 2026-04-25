@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-             
+            #region
+            //using AppDbContext db = new AppDbContext();
+
+            //db.Database.EnsureCreated();
+            #endregion
         }
     }
 }
